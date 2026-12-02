@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg?ref=41fw6r6c)
-![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/hajilok/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/rank.svg?ref=41fw6r6c)
-![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/reward.svg?ref=41fw6r6c)
+[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?ref=41fw6r6c)
+[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/hajilok/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?ref=41fw6r6c)
+[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/hajilok/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?ref=41fw6r6c)
 
 # Midnight Salted Honey-Cinnamon Crust Toast
 
